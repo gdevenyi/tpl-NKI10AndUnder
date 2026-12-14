@@ -1,0 +1,9 @@
+2.0.0 2026-12-14
+  - Initial TemplateFlow 2.0 (BIDS 1.11.0) curation from NKI10andUnder.zip
+    (Avants & Tustison, 2018, https://doi.org/10.6084/m9.figshare.915436.v2).
+  - Reoriented all 14 curated NIfTI volumes from LAS to canonical RAS+ with
+    sform_code=5 and qform_code=5 (scripts/curate.py).
+  - Included T1w, desc-brain_T1w, four brain/extraction/registration masks, two
+    brain probability maps, and six tissue priors.
+  - Added LICENSE (CC-BY-4.0), README.md, template_description.json, and
+    tpl-NKI10AndUnder_participants.{tsv,json} (13 pediatric participants aged 4-10 years).

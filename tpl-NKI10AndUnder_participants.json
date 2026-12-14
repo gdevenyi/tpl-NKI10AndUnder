@@ -1,0 +1,19 @@
+{
+  "participant_id": {
+    "Description": "The participant identifier: sub- followed by the source_id."
+  },
+  "source_id": {
+    "Description": "The identifier of the participant in the NKI-Rockland Sample and the ANTs/ANTsR Brain Templates Figshare record."
+  },
+  "age": {
+    "Description": "The age of the participant at the time of scanning.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "The sex of the participant.",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  }
+}
